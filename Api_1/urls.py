@@ -20,4 +20,6 @@ from app import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('fun/<d>',views.fun),
+    # path('fun/',views.fun),
+    
 ]
